@@ -1,0 +1,27 @@
+{
+  "launcherName": "Lukefrio Launcher",
+  "launcherVersion": "1.0.0",
+  "launcherDownloadUrl": "",
+  "catalogVersion": 2,
+  "updatedAt": "2026-11-30",
+  "apps": [
+    {
+      "id": "system-monitor",
+      "name": "System Monitor",
+      "version": "1.0.0",
+      "featured": true,
+      "category": "Nástroje",
+      "shortDescription": "Živý monitor CPU, RAM, disků a specifikací PC v designu Liquid Glass.",
+      "description": "Přehledný systémový monitor pro Windows s animovanými prstenci pro vytížení CPU a RAM, živým grafem procesoru, přehledem disků a rychlým kopírováním HW specifikací.",
+      "author": "Lukefrio Dev",
+      "packageType": "zip",
+      "executable": "SystemMonitor.exe",
+      "downloadUrl": "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/v1.0.0/SystemMonitor-1.0.0.zip",
+      "sizeLabel": "~115 MB",
+      "accentColor": "#30D158",
+      "accentColorEnd": "#0A84FF",
+      "iconText": "SM",
+      "releaseNotes": "První vydání aplikace System Monitor."
+    }
+  ]
+}
