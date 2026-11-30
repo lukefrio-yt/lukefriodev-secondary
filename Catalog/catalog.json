@@ -8,20 +8,20 @@
     {
       "id": "system-monitor",
       "name": "System Monitor",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "featured": true,
       "category": "Nástroje",
-      "shortDescription": "Živý monitor CPU, RAM, disků a specifikací PC v designu Liquid Glass.",
-      "description": "Přehledný systémový monitor pro Windows s animovanými prstenci pro vytížení CPU a RAM, živým grafem procesoru, přehledem disků a rychlým kopírováním HW specifikací.",
+      "shortDescription": "Živý monitor CPU, RAM, žebříček procesů, sítě a disků v Liquid Glass.",
+      "description": "Přehledný systémový monitor pro Windows s animovanými prstenci pro CPU a RAM, živými grafy, žebříčkem nejnáročnějších procesů (s možností ukončení), přehledem sítě, baterie i disků.",
       "author": "Lukefrio Dev",
       "packageType": "zip",
       "executable": "SystemMonitor.exe",
-      "downloadUrl": "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/v.1.0.0.1/SystemMonitor-1.0.0.zip",
+      "downloadUrl": "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/v1.1.0/SystemMonitor-1.1.0.zip",
       "sizeLabel": "~115 MB",
       "accentColor": "#30D158",
       "accentColorEnd": "#0A84FF",
       "iconText": "SM",
-      "releaseNotes": "První vydání aplikace System Monitor."
+      "releaseNotes": "v1.1.0: Žebříček procesů podle RAM/CPU, živý graf RAM, síťové adaptéry, stav baterie a plynulé záložky."
     }
   ]
 }
