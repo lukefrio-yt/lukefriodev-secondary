@@ -2,26 +2,24 @@
   "launcherName": "Lukefrio Launcher",
   "launcherVersion": "1.0.0",
   "launcherDownloadUrl": "",
-  "catalogVersion": 2,
-  "updatedAt": "2026-11-30",
+  "catalogVersion": 3,
+  "updatedAt": "2026-12-06",
   "apps": [
     {
-      "id": "system-monitor",
-      "name": "System Monitor",
-      "version": "1.1.0",
+      "id": "lukefrio-downloader",
+      "name": "Lukefrio Downloader",
+      "version": "1.0.0",
       "featured": true,
       "category": "Nástroje",
-      "shortDescription": "Živý monitor CPU, RAM, žebříček procesů, sítě a disků v Liquid Glass.",
-      "description": "Přehledný systémový monitor pro Windows s animovanými prstenci pro CPU a RAM, živými grafy, žebříčkem nejnáročnějších procesů (s možností ukončení), přehledem sítě, baterie i disků.",
+      "shortDescription": "Stahování videí až v 8K/4K, MP3/WAV, offline Shorts přehrávač a automatické sledování kanálů.",
+      "description": "Lukefrio Downloader v Liquid Glass designu podporuje YouTube, X (Twitter), TikTok, Instagram, Twitch, SoundCloud a další platformy. Nabízí všechny kvality (od 360p po 8K), hromadné stažení až 2000+ Shorts s offline vertikálním přehrávačem a automatické sledování kanálů na pozadí.",
       "author": "Lukefrio Dev",
       "packageType": "zip",
-      "executable": "SystemMonitor.exe",
-      "downloadUrl": "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/v1.1.0/SystemMonitor-1.1.0.zip",
+      "executable": "Lukefrio Downloader.exe",
+      "downloadUrl": "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/downloader-v1.0.0/Lukefrio-Downloader-1.0.0.zip",
       "sizeLabel": "~115 MB",
-      "accentColor": "#30D158",
-      "accentColorEnd": "#0A84FF",
-      "iconText": "SM",
-      "releaseNotes": "v1.1.0: Žebříček procesů podle RAM/CPU, živý graf RAM, síťové adaptéry, stav baterie a plynulé záložky."
+      "accentColor": "#1685f8",
+      "releaseNotes": "První vydání v1.0.0: YouTube (8K–360p, MP3/WAV), X, TikTok/Reels, Offline Shorts feed a Sledování kanálů."
     }
   ]
 }
