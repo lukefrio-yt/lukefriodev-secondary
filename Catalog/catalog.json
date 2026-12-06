@@ -1,25 +1,25 @@
 {
-  "launcherName": "Lukefrio Launcher",
-  "launcherVersion": "1.0.0",
-  "launcherDownloadUrl": "",
-  "catalogVersion": 3,
-  "updatedAt": "2026-12-06",
-  "apps": [
-    {
-      "id": "lukefrio-downloader",
-      "name": "Lukefrio Downloader",
-      "version": "1.0.0",
-      "featured": true,
-      "category": "Nástroje",
-      "shortDescription": "Stahování videí až v 8K/4K, MP3/WAV, offline Shorts přehrávač a automatické sledování kanálů.",
-      "description": "Lukefrio Downloader v Liquid Glass designu podporuje YouTube, X (Twitter), TikTok, Instagram, Twitch, SoundCloud a další platformy. Nabízí všechny kvality (od 360p po 8K), hromadné stažení až 2000+ Shorts s offline vertikálním přehrávačem a automatické sledování kanálů na pozadí.",
-      "author": "Lukefrio Dev",
-      "packageType": "zip",
-      "executable": "Lukefrio Downloader.exe",
-      "downloadUrl": "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/downloader-v1.0.0/Lukefrio-Downloader-1.0.0.zip",
-      "sizeLabel": "~115 MB",
-      "accentColor": "#1685f8",
-      "releaseNotes": "První vydání v1.0.0: YouTube (8K–360p, MP3/WAV), X, TikTok/Reels, Offline Shorts feed a Sledování kanálů."
-    }
-  ]
+    "launcherName":  "Lukefrio Launcher",
+    "launcherVersion":  "1.0.1",
+    "launcherDownloadUrl":  "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/v1.0.1/Lukefrio-Launcher-Setup-1.0.1.exe",
+    "catalogVersion":  4,
+    "updatedAt":  "2026-12-06",
+    "apps":  [
+                 {
+                     "id":  "lukefrio-downloader",
+                     "name":  "Lukefrio Downloader",
+                     "version":  "1.0.0",
+                     "featured":  true,
+                     "category":  "Nástroje",
+                     "shortDescription":  "Stahování videí až v 8K/4K, MP3/WAV, více platforem a automatické sledování kanálů.",
+                     "description":  "Lukefrio Downloader v Liquid Glass designu podporuje YouTube, X (Twitter), TikTok, Instagram, Twitch, SoundCloud a další platformy. Nabízí všechny kvality (od 360p po 8K), extrakci audia (MP3, WAV, FLAC, M4A) a automatické sledování kanálů na pozadí.",
+                     "author":  "Lukefrio Dev",
+                     "packageType":  "zip",
+                     "executable":  "Lukefrio Downloader.exe",
+                     "downloadUrl":  "https://github.com/lukefrio-yt/lukefriodev-secondary/releases/download/downloader-v1.0.0/Lukefrio-Downloader-1.0.0.zip",
+                     "sizeLabel":  "~112 MB",
+                     "accentColor":  "#1685f8",
+                     "releaseNotes":  "První vydání v1.0.0: YouTube (8K–360p, MP3/WAV), X, TikTok/Reels a Sledování kanálů."
+                 }
+             ]
 }
